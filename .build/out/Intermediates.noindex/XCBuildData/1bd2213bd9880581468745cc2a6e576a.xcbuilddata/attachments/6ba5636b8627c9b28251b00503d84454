@@ -1,0 +1,679 @@
+{
+  "" : {
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/HoldOnToMyTexts-primary.dia",
+    "emit-module-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/HoldOnToMyTexts-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/HoldOnToMyTexts-primary-emit-module.dia",
+    "pch" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/HoldOnToMyTexts-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/HoldOnToMyTexts-primary.swiftdeps"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/DerivedSources/resource_bundle_accessor.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/resource_bundle_accessor.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/resource_bundle_accessor.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/resource_bundle_accessor.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/resource_bundle_accessor.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/resource_bundle_accessor.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/resource_bundle_accessor.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/resource_bundle_accessor.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/resource_bundle_accessor~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/App/AppCommands.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AppCommands.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AppCommands.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AppCommands.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AppCommands.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AppCommands.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AppCommands.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AppCommands.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AppCommands~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/App/AppEnvironment.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AppEnvironment.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AppEnvironment.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AppEnvironment.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AppEnvironment.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AppEnvironment.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AppEnvironment.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AppEnvironment.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AppEnvironment~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/App/HoldOnToMyTextsApp.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/HoldOnToMyTextsApp.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/HoldOnToMyTextsApp.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/HoldOnToMyTextsApp.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/HoldOnToMyTextsApp.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/HoldOnToMyTextsApp.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/HoldOnToMyTextsApp.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/HoldOnToMyTextsApp.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/HoldOnToMyTextsApp~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Extensions/Date+Relative.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Date+Relative.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Date+Relative.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Date+Relative.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Date+Relative.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Date+Relative.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Date+Relative.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Date+Relative.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Date+Relative~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Extensions/NSAttributedString+Codable.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/NSAttributedString+Codable.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/NSAttributedString+Codable.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/NSAttributedString+Codable.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/NSAttributedString+Codable.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/NSAttributedString+Codable.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/NSAttributedString+Codable.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/NSAttributedString+Codable.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/NSAttributedString+Codable~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Extensions/View+Drawer.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/View+Drawer.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/View+Drawer.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/View+Drawer.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/View+Drawer.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/View+Drawer.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/View+Drawer.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/View+Drawer.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/View+Drawer~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Models/Paste.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Paste.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Paste.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Paste.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Paste.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Paste.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Paste.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Paste.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Paste~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Models/PasteAction.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteAction.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteAction.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteAction.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteAction.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteAction.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteAction.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteAction.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteAction~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Models/PasteContent.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteContent.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteContent.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteContent.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteContent.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteContent.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteContent.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteContent.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteContent~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Models/PasteMetadata.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteMetadata.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteMetadata.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteMetadata.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteMetadata.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteMetadata.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteMetadata.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteMetadata.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteMetadata~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Models/SortOrder.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SortOrder.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SortOrder.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SortOrder.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SortOrder.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SortOrder.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SortOrder.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SortOrder.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SortOrder~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Models/SyntaxLanguage.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxLanguage.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxLanguage.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxLanguage.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxLanguage.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxLanguage.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxLanguage.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxLanguage.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxLanguage~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Persistence/Migrations/SchemaVersion.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SchemaVersion.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SchemaVersion.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SchemaVersion.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SchemaVersion.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SchemaVersion.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SchemaVersion.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SchemaVersion.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SchemaVersion~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Persistence/PasteRepository.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRepository.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRepository.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRepository.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRepository.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRepository.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRepository.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRepository.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRepository~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Persistence/PasteStore.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteStore.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteStore.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteStore.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteStore.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteStore.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteStore.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteStore.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteStore~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Persistence/PersistenceController.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PersistenceController.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PersistenceController.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PersistenceController.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PersistenceController.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PersistenceController.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PersistenceController.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PersistenceController.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PersistenceController~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Persistence/Serialization/AttributedStringCodec.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AttributedStringCodec.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AttributedStringCodec.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AttributedStringCodec.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AttributedStringCodec.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AttributedStringCodec.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AttributedStringCodec.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AttributedStringCodec.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AttributedStringCodec~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Persistence/Serialization/PasteRecord.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRecord.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRecord.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRecord.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRecord.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRecord.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRecord.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRecord.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRecord~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Persistence/Serialization/PasteRecordMapper.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRecordMapper.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRecordMapper.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRecordMapper.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRecordMapper.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRecordMapper.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRecordMapper.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRecordMapper.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteRecordMapper~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Persistence/Serialization/RTFDCodec.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RTFDCodec.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RTFDCodec.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RTFDCodec.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RTFDCodec.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RTFDCodec.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RTFDCodec.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RTFDCodec.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RTFDCodec~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Preview Content/PasteFixtures.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteFixtures.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteFixtures.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteFixtures.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteFixtures.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteFixtures.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteFixtures.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteFixtures.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteFixtures~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Preview Content/PreviewPersistence.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PreviewPersistence.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PreviewPersistence.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PreviewPersistence.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PreviewPersistence.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PreviewPersistence.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PreviewPersistence.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PreviewPersistence.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PreviewPersistence~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Rich Text/AttributedStringFactory.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AttributedStringFactory.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AttributedStringFactory.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AttributedStringFactory.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AttributedStringFactory.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AttributedStringFactory.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AttributedStringFactory.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AttributedStringFactory.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/AttributedStringFactory~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Rich Text/Grammars/GenericGrammar.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/GenericGrammar.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/GenericGrammar.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/GenericGrammar.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/GenericGrammar.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/GenericGrammar.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/GenericGrammar.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/GenericGrammar.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/GenericGrammar~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Rich Text/Grammars/Grammar.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Grammar.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Grammar.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Grammar.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Grammar.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Grammar.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Grammar.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Grammar.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/Grammar~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Rich Text/Grammars/JavaScriptGrammar.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/JavaScriptGrammar.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/JavaScriptGrammar.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/JavaScriptGrammar.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/JavaScriptGrammar.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/JavaScriptGrammar.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/JavaScriptGrammar.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/JavaScriptGrammar.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/JavaScriptGrammar~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Rich Text/Grammars/PythonGrammar.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PythonGrammar.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PythonGrammar.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PythonGrammar.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PythonGrammar.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PythonGrammar.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PythonGrammar.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PythonGrammar.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PythonGrammar~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Rich Text/Grammars/SwiftGrammar.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SwiftGrammar.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SwiftGrammar.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SwiftGrammar.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SwiftGrammar.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SwiftGrammar.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SwiftGrammar.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SwiftGrammar.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SwiftGrammar~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Rich Text/LanguageDetector.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/LanguageDetector.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/LanguageDetector.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/LanguageDetector.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/LanguageDetector.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/LanguageDetector.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/LanguageDetector.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/LanguageDetector.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/LanguageDetector~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Rich Text/PasteboardBridge.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteboardBridge.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteboardBridge.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteboardBridge.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteboardBridge.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteboardBridge.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteboardBridge.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteboardBridge.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteboardBridge~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Rich Text/PasteboardImporter.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteboardImporter.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteboardImporter.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteboardImporter.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteboardImporter.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteboardImporter.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteboardImporter.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteboardImporter.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteboardImporter~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Rich Text/RichTextEngine.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RichTextEngine.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RichTextEngine.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RichTextEngine.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RichTextEngine.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RichTextEngine.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RichTextEngine.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RichTextEngine.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RichTextEngine~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Rich Text/SyntaxHighlighter.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxHighlighter.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxHighlighter.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxHighlighter.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxHighlighter.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxHighlighter.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxHighlighter.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxHighlighter.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxHighlighter~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Rich Text/Themes/DarkSyntaxTheme.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/DarkSyntaxTheme.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/DarkSyntaxTheme.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/DarkSyntaxTheme.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/DarkSyntaxTheme.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/DarkSyntaxTheme.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/DarkSyntaxTheme.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/DarkSyntaxTheme.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/DarkSyntaxTheme~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Rich Text/Themes/LightSyntaxTheme.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/LightSyntaxTheme.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/LightSyntaxTheme.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/LightSyntaxTheme.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/LightSyntaxTheme.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/LightSyntaxTheme.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/LightSyntaxTheme.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/LightSyntaxTheme.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/LightSyntaxTheme~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Rich Text/Themes/SyntaxTheme.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxTheme.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxTheme.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxTheme.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxTheme.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxTheme.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxTheme.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxTheme.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SyntaxTheme~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Services/ClipboardService.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ClipboardService.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ClipboardService.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ClipboardService.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ClipboardService.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ClipboardService.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ClipboardService.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ClipboardService.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ClipboardService~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Services/ExportService.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ExportService.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ExportService.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ExportService.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ExportService.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ExportService.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ExportService.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ExportService.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ExportService~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Services/PinningService.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PinningService.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PinningService.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PinningService.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PinningService.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PinningService.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PinningService.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PinningService.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PinningService~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Services/SearchService.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SearchService.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SearchService.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SearchService.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SearchService.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SearchService.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SearchService.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SearchService.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SearchService~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Services/ShareService.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareService.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareService.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareService.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareService.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareService.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareService.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareService.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareService~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/ViewModels/PasteCardViewModel.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardViewModel.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardViewModel.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardViewModel.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardViewModel.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardViewModel.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardViewModel.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardViewModel.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardViewModel~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/ViewModels/PasteEditorViewModel.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteEditorViewModel.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteEditorViewModel.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteEditorViewModel.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteEditorViewModel.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteEditorViewModel.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteEditorViewModel.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteEditorViewModel.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteEditorViewModel~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/ViewModels/PasteListViewModel.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteListViewModel.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteListViewModel.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteListViewModel.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteListViewModel.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteListViewModel.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteListViewModel.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteListViewModel.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteListViewModel~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/ViewModels/ShareExportViewModel.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareExportViewModel.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareExportViewModel.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareExportViewModel.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareExportViewModel.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareExportViewModel.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareExportViewModel.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareExportViewModel.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareExportViewModel~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/ViewModels/SidebarViewModel.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarViewModel.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarViewModel.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarViewModel.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarViewModel.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarViewModel.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarViewModel.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarViewModel.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarViewModel~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Editor/CodeBlockView.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/CodeBlockView.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/CodeBlockView.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/CodeBlockView.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/CodeBlockView.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/CodeBlockView.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/CodeBlockView.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/CodeBlockView.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/CodeBlockView~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Editor/EditorToolbar.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/EditorToolbar.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/EditorToolbar.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/EditorToolbar.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/EditorToolbar.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/EditorToolbar.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/EditorToolbar.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/EditorToolbar.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/EditorToolbar~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Editor/FormattingToolbar.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/FormattingToolbar.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/FormattingToolbar.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/FormattingToolbar.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/FormattingToolbar.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/FormattingToolbar.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/FormattingToolbar.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/FormattingToolbar.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/FormattingToolbar~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Editor/PasteEditorView.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteEditorView.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteEditorView.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteEditorView.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteEditorView.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteEditorView.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteEditorView.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteEditorView.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteEditorView~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Editor/RichTextEditorView.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RichTextEditorView.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RichTextEditorView.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RichTextEditorView.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RichTextEditorView.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RichTextEditorView.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RichTextEditorView.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RichTextEditorView.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RichTextEditorView~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Root/DrawerContainerView.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/DrawerContainerView.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/DrawerContainerView.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/DrawerContainerView.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/DrawerContainerView.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/DrawerContainerView.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/DrawerContainerView.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/DrawerContainerView.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/DrawerContainerView~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Root/RootView.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RootView.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RootView.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RootView.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RootView.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RootView.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RootView.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RootView.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RootView~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Share/ExportFormatPicker.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ExportFormatPicker.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ExportFormatPicker.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ExportFormatPicker.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ExportFormatPicker.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ExportFormatPicker.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ExportFormatPicker.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ExportFormatPicker.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ExportFormatPicker~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Share/ShareExportButton.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareExportButton.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareExportButton.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareExportButton.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareExportButton.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareExportButton.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareExportButton.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareExportButton.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ShareExportButton~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Shared/ConfirmDeleteAlert.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ConfirmDeleteAlert.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ConfirmDeleteAlert.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ConfirmDeleteAlert.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ConfirmDeleteAlert.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ConfirmDeleteAlert.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ConfirmDeleteAlert.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ConfirmDeleteAlert.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ConfirmDeleteAlert~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Shared/EmptyStateView.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/EmptyStateView.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/EmptyStateView.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/EmptyStateView.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/EmptyStateView.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/EmptyStateView.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/EmptyStateView.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/EmptyStateView.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/EmptyStateView~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Shared/RenameSheet.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RenameSheet.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RenameSheet.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RenameSheet.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RenameSheet.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RenameSheet.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RenameSheet.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RenameSheet.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/RenameSheet~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Sidebar/ClickToPasteCard.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ClickToPasteCard.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ClickToPasteCard.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ClickToPasteCard.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ClickToPasteCard.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ClickToPasteCard.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ClickToPasteCard.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ClickToPasteCard.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/ClickToPasteCard~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Sidebar/PasteCardContextMenu.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardContextMenu.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardContextMenu.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardContextMenu.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardContextMenu.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardContextMenu.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardContextMenu.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardContextMenu.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardContextMenu~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Sidebar/PasteCardView.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardView.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardView.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardView.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardView.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardView.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardView.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardView.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteCardView~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Sidebar/PasteListView.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteListView.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteListView.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteListView.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteListView.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteListView.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteListView.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteListView.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/PasteListView~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Sidebar/SidebarHeaderView.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarHeaderView.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarHeaderView.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarHeaderView.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarHeaderView.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarHeaderView.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarHeaderView.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarHeaderView.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarHeaderView~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Sidebar/SidebarSearchBar.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarSearchBar.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarSearchBar.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarSearchBar.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarSearchBar.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarSearchBar.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarSearchBar.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarSearchBar.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarSearchBar~partial.swiftmodule"
+  },
+  "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/HoldOnToMyTexts/Views/Sidebar/SidebarView.swift" : {
+    "const-values" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarView.swiftconstvalues",
+    "dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarView.d",
+    "diagnostics" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarView.dia",
+    "index-unit-output-path" : "/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarView.o",
+    "llvm-bc" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarView.bc",
+    "object" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarView.o",
+    "swift-dependencies" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarView.swiftdeps",
+    "swiftmodule" : "/Users/northiamran/Desktop/hold_on_to_my_texts/HOTMTSwift/.build/out/Intermediates.noindex/HoldOnToMyTexts.build/Debug/HoldOnToMyTexts-p.build/Objects-normal/arm64/SidebarView~partial.swiftmodule"
+  }
+}

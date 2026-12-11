@@ -1,0 +1,7 @@
+Target dependency graph (3 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'HoldOnToMyTexts-product' in project 'HoldOnToMyTexts'
+➜ Explicit dependency on target 'HoldOnToMyTexts_HoldOnToMyTexts' in project 'HoldOnToMyTexts'
+Target 'HoldOnToMyTexts-product' in project 'HoldOnToMyTexts'
+➜ Explicit dependency on target 'HoldOnToMyTexts_HoldOnToMyTexts' in project 'HoldOnToMyTexts'
+Target 'HoldOnToMyTexts_HoldOnToMyTexts' in project 'HoldOnToMyTexts' (no dependencies)

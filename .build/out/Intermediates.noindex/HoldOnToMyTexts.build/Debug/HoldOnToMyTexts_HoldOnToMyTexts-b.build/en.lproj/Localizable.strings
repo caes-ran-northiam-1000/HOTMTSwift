@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NEW_PASTE</key>
+	<string>New Paste</string>
+	<key>RECENT_PASTES</key>
+	<string>Recent Pastes</string>
+	<key>SEARCH_PASTES</key>
+	<string>Search pastes</string>
+	<key>UNTITLED</key>
+	<string>Untitled</string>
+</dict>
+</plist>
